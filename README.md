@@ -45,7 +45,7 @@
   </tr>
   <tr>
     <td colspan="2">
-      <b>🧠 Core Strengths:</b> Data Cleaning & ETL &nbsp;•&nbsp; Star-Schema Modeling &nbsp;•&nbsp; Time Intelligence &nbsp;•&nbsp; KPI Reporting &nbsp;•&nbsp; Pivot Tables & Slicers &nbsp;•&nbsp; Matplotlib & Seaborn
+      <b>🧠 Core Strengths:</b> Data Cleaning & ETL &nbsp;•&nbsp; Star-Schema Modeling &nbsp;•&nbsp; Time Intelligence &nbsp;•&nbsp; KPI Reporting &nbsp;•&nbsp; Pivot Tables & Slicers
     </td>
   </tr>
 </table>
