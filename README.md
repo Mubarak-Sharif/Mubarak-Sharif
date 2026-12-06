@@ -22,14 +22,14 @@
 
 </div>
 
----
+<br />
 
 ## 🛠️ Tech Stack & Analytics Toolkit
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>📊 BI & Data Visualization</b><br /><br />
+      <b>📊 BI & Visualization</b><br /><br />
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
       <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
       <img src="https://img.shields.io/badge/DAX-087E8B?style=for-the-badge" alt="DAX" />
@@ -45,16 +45,16 @@
   </tr>
   <tr>
     <td colspan="2">
-      <b>🧠 Core Competencies:</b> &nbsp; Data Cleaning & ETL &nbsp;•&nbsp; Star-Schema Data Modeling &nbsp;•&nbsp; Time Intelligence &nbsp;•&nbsp; KPI Reporting &nbsp;•&nbsp; Pivot Tables & Slicers &nbsp;•&nbsp; Matplotlib & Seaborn
+      <b>🧠 Core Strengths:</b> Data Cleaning & ETL &nbsp;•&nbsp; Star-Schema Modeling &nbsp;•&nbsp; Time Intelligence &nbsp;•&nbsp; KPI Reporting &nbsp;•&nbsp; Pivot Tables & Slicers &nbsp;•&nbsp; Matplotlib & Seaborn
     </td>
   </tr>
 </table>
 
----
+<br />
 
 ## 📊 Featured Analytics Projects
 
-<sub>End-to-end BI solutions covering data cleaning, relational modeling, DAX measures, and interactive storytelling.</sub>
+<sub>End-to-end BI solutions covering data preparation, modeling, DAX metrics, and executive reporting.</sub>
 
 <br />
 
@@ -71,7 +71,7 @@
         <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" alt="DAX" />
         <img src="https://img.shields.io/badge/Data%20Modeling-6B3FA0?style=flat-square" alt="Data Modeling" />
       </p>
-      <a href="https://github.com/Mubarak-Sharif/Retail-Dashboard"><b>Explore Dashboard & Repo →</b></a>
+      <p><a href="https://github.com/Mubarak-Sharif/Retail-Dashboard"><b>View Repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏢 <a href="https://github.com/Mubarak-Sharif/365-creative-inc-excel-dashboard">365 Creative Inc. Excel Dashboard</a></h3>
@@ -84,7 +84,7 @@
         <img src="https://img.shields.io/badge/Pivot%20Tables-1D6F42?style=flat-square" alt="Pivot Tables" />
         <img src="https://img.shields.io/badge/Slicers-2E8B57?style=flat-square" alt="Slicers" />
       </p>
-      <a href="https://github.com/Mubarak-Sharif/365-creative-inc-excel-dashboard"><b>Explore Dashboard & Repo →</b></a>
+      <p><a href="https://github.com/Mubarak-Sharif/365-creative-inc-excel-dashboard"><b>View Repository →</b></a></p>
     </td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@
         <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" alt="DAX" />
         <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query" />
       </p>
-      <a href="https://github.com/Mubarak-Sharif/Ecommerce-Sales-Dashboard"><b>Explore Dashboard & Repo →</b></a>
+      <p><a href="https://github.com/Mubarak-Sharif/Ecommerce-Sales-Dashboard"><b>View Repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🍽️ <a href="https://github.com/Mubarak-Sharif/365-Grannys-Cafe-Power-BI">365 Granny's Cafe Analytics</a></h3>
@@ -112,28 +112,18 @@
         <img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" alt="DAX" />
         <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" alt="Power Query" />
       </p>
-      <a href="https://github.com/Mubarak-Sharif/365-Grannys-Cafe-Power-BI"><b>Explore Dashboard & Repo →</b></a>
+      <p><a href="https://github.com/Mubarak-Sharif/365-Grannys-Cafe-Power-BI"><b>View Repository →</b></a></p>
     </td>
   </tr>
 </table>
 
----
-
-## 📈 GitHub Activity & Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mubarak-Sharif&show_icons=true&bg_color=00000000&title_color=087E8B&text_color=7f8c8d&icon_color=087E8B&border_color=087E8B&hide_border=false" alt="Mubarak's GitHub Stats" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mubarak-Sharif&layout=compact&bg_color=00000000&title_color=087E8B&text_color=7f8c8d&border_color=087E8B&hide_border=false" alt="Top Languages" />
-</div>
-
----
+<br />
 
 <div align="center">
 
 ### 🤝 Open to Data Analyst & BI Opportunities
 
-<p>Have a dataset that needs clarity or a role where data drives strategy? Let's connect.</p>
+<p>Have a dataset that needs clarity or a team looking for data-driven insights? Let's connect.</p>
 
 <a href="https://www.linkedin.com/in/mubarak-sharif">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
