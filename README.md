@@ -121,6 +121,10 @@
 
 <div align="center">
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mubarak-Sharif&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=F59E0B&currStreakLabel=14B8A6&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak">
+</p>
+
 ### 🤝 Open to Data Analyst & BI Opportunities
 
 <p>Have a dataset that needs clarity or a team looking for data-driven insights? Let's connect.</p>
