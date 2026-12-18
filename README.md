@@ -115,6 +115,48 @@
       <p><a href="https://github.com/Mubarak-Sharif/365-Grannys-Cafe-Power-BI"><b>View Repository →</b></a></p>
     </td>
   </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🚗 <a href="https://github.com/Mubarak-Sharif/Uber-Drives-2016-EDA">Uber Drives 2016 EDA</a></h3>
+<p>Exploratory analysis of 2016 Uber trips with data cleaning, business vs personal patterns, and trip trends.</p>
+<blockquote>
+🚕 <b>Key Impact:</b> Analyzed <b>1,150</b> trips covering <b>12,119.8</b> miles, with December as the busiest month.</blockquote>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+</p>
+<p><a href="https://github.com/Mubarak-Sharif/Uber-Drives-2016-EDA"><b>View Repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏥 <a href="https://github.com/Mubarak-Sharif/Haberman-Survival-EDA">Haberman's Survival EDA</a></h3>
+<p>Practice EDA of the Haberman breast cancer survival dataset, comparing patients who survived 5 years or longer with those who did not.</p>
+<blockquote>
+📊 <b>Key Impact:</b> Of <b>306</b> patients, <b>225 (73.5%)</b> survived 5 years or longer; mean positive nodes were <b>2.79 vs 7.46</b>.</blockquote>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" />
+</p>
+<p><a href="https://github.com/Mubarak-Sharif/Haberman-Survival-EDA"><b>View Repository →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/Mubarak-Sharif/Auto-Sales-Summary-Report">Auto Sales Summary Report</a></h3>
+<p>Python automation that turns a sales CSV into a formatted Excel summary report with KPIs, NumPy statistics, and Matplotlib charts.</p>
+<blockquote>
+⚙️ <b>Key Impact:</b> Total sales of <b>6,383,500</b>, top product <b>Laptop</b>, top region <b>Faisalabad at 2,142,000</b>.</blockquote>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+<p><a href="https://github.com/Mubarak-Sharif/Auto-Sales-Summary-Report"><b>View Repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr> 
 </table>
 
 <br />
