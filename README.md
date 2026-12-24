@@ -141,8 +141,31 @@
 <p><a href="https://github.com/Mubarak-Sharif/Haberman-Survival-EDA"><b>View Repository →</b></a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/Mubarak-Sharif/Auto-Sales-Summary-Report">Auto Sales Summary Report</a></h3>
+<p>Python automation that turns a sales CSV into a formatted Excel summary report with KPIs, NumPy statistics and Matplotlib charts.</p>
+<blockquote>⚙️ <b>Key Impact:</b> Summarized <b>PKR 6,383,500</b> in sales, with Laptop as the top product and Faisalabad as the top region.</blockquote>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+</p>
+<p><a href="https://github.com/Mubarak-Sharif/Auto-Sales-Summary-Report"><b>View Repository →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🚲 <a href="https://github.com/Mubarak-Sharif/Adventure-Works-Power-BI-Dashboard">Adventure Works Power BI Dashboard</a></h3>
+<p>Three-page Power BI report on sales, profit, returns, products and customers, with field parameters, gauge targets and what-if price adjustment.</p>
+<blockquote>📈 <b>Key Impact:</b> Analyzed <b>$24.91M</b> in revenue and <b>$10.46M</b> in profit across <b>25,164</b> unique orders.</blockquote>
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="https://img.shields.io/badge/DAX-0078D4?style=flat-square" alt="DAX" />
+<img src="https://img.shields.io/badge/Data%20Modeling-6B42A0?style=flat-square" alt="Data Modeling" />
+</p>
+<p><a href="https://github.com/Mubarak-Sharif/Adventure-Works-Power-BI-Dashboard"><b>View Repository →</b></a></p>
+</td>
+</tr>
 </table>
-
 <br />
 
 <div align="center">
